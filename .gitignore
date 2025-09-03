@@ -1,0 +1,48 @@
+# =========================
+# Node Modules & pnpm
+# =========================
+node_modules/
+.pnpm-store/
+.pnpm-debug.log
+
+# =========================
+# Build outputs
+# =========================
+dist/
+build/
+*.tsbuildinfo
+
+# =========================
+# Vite / React / Web
+# =========================
+.vite/
+*.local
+.env
+.env.*.local
+
+# =========================
+# Turbo Repo
+# =========================
+.turbo/
+.cache/
+out/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# System files
+# =========================
+.DS_Store
+Thumbs.db
+*.log
+
+# =========================
+# Optional: Mac / Windows
+# =========================
+*.swp
+*.swo
